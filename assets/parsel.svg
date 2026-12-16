@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="166" viewBox="0 0 390 166" role="img" aria-labelledby="title">
+  <title id="title">Parsel allows the discount limit in a message to the VP and blocks it for the customer.</title>
+  <rect width="390" height="166" rx="9" fill="#eef3f8"/>
+  <path d="M23 57H367M23 107H367" stroke="#cbd6e0"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#1f2328" font-size="17">
+    <text x="23" y="37" font-weight="600" font-size="19">We can offer up to 20% off.</text>
+    <text x="23" y="88">Rachel · Customer</text>
+    <text x="23" y="140">Daniel · VP</text>
+    <text x="365" y="88" text-anchor="end" fill="#b4232e">Blocked</text>
+    <text x="365" y="140" text-anchor="end" fill="#147237">Allowed</text>
+  </g>
+  <g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#b4232e"><rect x="280" y="79" width="14" height="10" rx="1.5"/><path d="M283 79v-3a4 4 0 0 1 8 0v3"/></g>
+    <path d="m280 134 5 5 10-11" stroke="#147237"/>
+  </g>
+</svg>
